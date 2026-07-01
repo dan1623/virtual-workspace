@@ -1,0 +1,45 @@
+.notifications-container {
+  position: fixed;
+  bottom: 20px;
+  right: 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  z-index: 1000;
+  pointer-events: none;
+}
+
+.notification {
+  background: white;
+  padding: 16px;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(255, 150, 180, 0.2);
+  border-left: 4px solid #ffb0c8;
+  animation: slideInRight 0.3s ease;
+  pointer-events: auto;
+}
+
+@keyframes slideInRight {
+  from {
+    opacity: 0;
+    transform: translateX(100px);
+  }
+  to {
+    opacity: 1;
+    transform: translateX(0);
+  }
+}
+
+.notification.join {
+  border-left-color: #90EE90;
+}
+
+.notification.leave {
+  border-left-color: #FFB6C1;
+}
+
+.notif-text {
+  color: #5a3a5a;
+  font-size: 14px;
+  font-weight: 500;
+}
